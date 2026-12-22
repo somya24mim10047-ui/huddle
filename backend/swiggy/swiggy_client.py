@@ -26,7 +26,8 @@ def get_location_details(address):
 
     elif address_key in [
         "vijay nagar indore",
-        "vijay nagar, indore"
+        "vijay nagar, indore",
+         "vijay nagar, indore, madhya pradesh, india"
     ]:
         return {
             "latitude": 22.75134,
