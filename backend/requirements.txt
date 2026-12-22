@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pytest
+google-genai
+python-dotenv
+mcp
