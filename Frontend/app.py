@@ -56,7 +56,7 @@ def render_html(content):
 
 API_BASE = st.sidebar.text_input(
     "🔌 Backend API",
-    "http://localhost:8000"
+    "https://huddle-backend1.onrender.com"
 ).rstrip("/")
 
 st.sidebar.markdown("---")
